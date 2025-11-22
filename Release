@@ -1,0 +1,8 @@
+Origin: C0H3N-5T0R3
+Label: C0H3N-5T0R3
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: C0H3N-5T0R3 - a cydia app store
